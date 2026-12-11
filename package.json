@@ -1,0 +1,13 @@
+{
+  "name": "kairodev-flight",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev":"next dev","build":"next build","start":"next start","lint":"eslint .","typecheck":"tsc --noEmit"},
+  "engines":{"node":">=22"},
+  "dependencies":{
+    "next":"16.5.1","react":"^19.2.0","react-dom":"^19.2.0","three":"^0.185.1","@react-three/fiber":"^9.4.0","@react-three/drei":"^10.7.7","gsap":"^3.13.0","lenis":"^1.3.0","framer-motion":"^12.23.0","lucide-react":"^0.577.0","react-hook-form":"^7.66.0","@hookform/resolvers":"^5.2.2","zod":"^4.1.12","@supabase/supabase-js":"^2.84.0","libphonenumber-js":"^1.12.0","resend":"^6.5.2","@fontsource-variable/geist":"^5.2.8","@fontsource-variable/geist-mono":"^5.2.7","@fontsource/instrument-serif":"^5.2.7"
+  },
+  "devDependencies":{
+    "typescript":"^5.9.3","@types/node":"^22.0.0","@types/react":"^19.2.0","@types/react-dom":"^19.2.0","@types/three":"^0.185.0","eslint":"^9.39.1","eslint-config-next":"16.5.1","tailwindcss":"^4.1.17","@tailwindcss/postcss":"^4.1.17","postcss":"^8.5.6"
+  }
+}
